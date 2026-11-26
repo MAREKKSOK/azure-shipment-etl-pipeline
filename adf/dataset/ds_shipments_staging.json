@@ -1,0 +1,46 @@
+{
+	"name": "ds_shipments_staging",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_azure_sql_marek",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "shipment_sk",
+				"type": "nvarchar"
+			},
+			{
+				"name": "shipment_id",
+				"type": "nvarchar"
+			},
+			{
+				"name": "order_id",
+				"type": "nvarchar"
+			},
+			{
+				"name": "warehouse_id",
+				"type": "nvarchar"
+			},
+			{
+				"name": "weight_kg",
+				"type": "nvarchar"
+			},
+			{
+				"name": "status",
+				"type": "nvarchar"
+			},
+			{
+				"name": "updated_at",
+				"type": "nvarchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "shipments_staging"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

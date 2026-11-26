@@ -1,0 +1,15 @@
+{
+    "name": "asd_shipments",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "AzureSqlDatabase",
+        "typeProperties": {
+            "server": "<YOUR_SQL_SERVER>.database.windows.net",
+            "database": "<YOUR_DATABASE>",
+            "encrypt": "mandatory",
+            "trustServerCertificate": false,
+            "authenticationType": "SystemAssignedManagedIdentity"
+        }
+    }
+}
